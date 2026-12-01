@@ -11,21 +11,3 @@ function colorMatrix = ColorMapRac(c1,c2,c3,n)
 
 % Demonstriranje izmena
 
-if nargin < 3
-    c1 = [239,237,245]/255;             % Blue
-    c2 = [188,189,220]/255;             % White
-    c3 = [0.4940,0.1840,0.5560];        % Red
-end
-
-if nargin < 4
-    n=25;
-end
-
-colorMatrix = zeros(2*n,3);
-
-for i = 1:numel(c1)
-    colorMatrix(1:n,i) = linspace(c1(i),c2(i),n);
-    colorMatrix(n+1:end,i) = linspace(c2(i),c3(i),n);
-end
-
-colorMatrix = unique(colorMatrix,'rows','stable');    % Remove the duplicate rows n and n+1 (both containing the values c2), keeping the original order
