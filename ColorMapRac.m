@@ -10,4 +10,4 @@ function colorMatrix = ColorMapRac(c1,c2,c3,n)
 % colorMatrix is 2*n-1. If no n is given, default value of 25 is used
 
 % Demonstriranje izmena
-
+%nova izmena
